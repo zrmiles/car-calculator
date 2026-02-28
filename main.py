@@ -3,9 +3,7 @@ import calculator
 
 if __name__ == '__main__':
     calc = calculator.Calculator()
-    calc.add_car(
-        calculator.Car('Toyota Corolla',price=700000,fuel_economy=10,service_cost=3000,insurance_cost=7000)
-    )
+
     calc.add_car(
         calculator.ElectroCar('Tesla Model S', 5000000, 30000, 300)
     )
